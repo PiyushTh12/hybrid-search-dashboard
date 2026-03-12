@@ -1,0 +1,5 @@
+[
+  {"id": 1, "text": "FastAPI is a modern Python web framework."},
+  {"id": 2, "text": "React is a frontend library for building UIs."},
+  {"id": 3, "text": "Hybrid search combines BM25 and embeddings."}
+]
